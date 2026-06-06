@@ -8,8 +8,7 @@
   "server": {
     "ip": "Chill-1naG.aternos.me",
     "port": 44595,
-    "version": "",
-    "try-creative": false
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
